@@ -1,0 +1,3 @@
+### metasploitable deployment for docker containers
+
+sudo docker run -dt --rm --network=metas-lab --name vulnerable-target -h metasploitable tleemcjr/metasploitable2
